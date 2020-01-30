@@ -40,15 +40,7 @@ This mechanical tulip will bloom into any color possible with just gentle touch 
  Tulip consists of 6 petals each with 5 SMD white LEDs. Each petal is connected with one of the Arduino output pins. Blossom hides 7 NeoPixel RGB LEDs. From an electrical point of view, the whole flower is ground and veins in petals are a positive voltage. Petals are opened by a pushrod which is going all the way down the stem to the base. The pushrod is controlled by a movement of a small hobby servo. Small leaf on the side of the stem is connected to TTP223 touch sensor inside the base and creates a capacitive touchpad. The wooden base contains a servo motor, touch IC and Arduino Nano.
 
 ![](https://i.ytimg.com/vi/NvRck1Xt7Oc/maxresdefault.jpg)
-## Cost Estimation
-* Arduino Mega- Rs 850
-* Base for decorative - Rs 600
-* LED's- Rs 400
-* 7 Segment Display + Buzzer - Rs 400
- ### OR
-  Alarm Clock - Rs 300
-* Bluetooth Speaker - Rs 600
-* Miscellaneous Cost - Rs 500
+
 
 
 
