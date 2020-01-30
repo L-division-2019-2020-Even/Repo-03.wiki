@@ -44,7 +44,7 @@ Design a decorative item, which is portable and easy to carry, produce different
 |3|Cost should be around Rs 4000|
 
 ### Problem definition version 1.2
-Design a decorative item, which is portable and easy to carry. It should produce different 3d patterns and characters in sequence. It should be colorful and user-friendly. The device should not exceed 1 feet in all 3 Dimensions, should weigh less than 1000grams, the budget must not exceed Rs 4000.
+Design a decorative item, which is portable and easy to carry. It should produce different 3d patterns and characters in sequence. It should be colorful and user-friendly. The device should not exceed 1 foot in all 3 Dimensions, should weigh less than 1000grams, the budget must not exceed Rs 4000.
 
 ### 1.5	Establish function
 
@@ -56,7 +56,7 @@ Design a decorative item, which is portable and easy to carry. It should produce
 |4|Alarm clock with buzzer.|
 
 ### Problem definition 1.3:-
-Design a decorative led cube, which is portable and easy to carry. It should produce different 3d patterns and characters in sequence. It should be colorful and user-friendly. The device should not exceed 1feet, should weigh less than 500grams, the budget must not exceed Rs 4000.
+Design a decorative led cube, which is portable and easy to carry. It should produce different 3d patterns and characters in sequence. It should be colorful and user-friendly. The device should not exceed 1 foot in all 3 dimensions, should weigh less than 1000 grams, the budget must not exceed Rs 4000.
 Additionally, it should be able to play music, has a night lamp mode and also houses an alarm clock.
 
 ## Cost Estimation
