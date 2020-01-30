@@ -15,7 +15,7 @@ Jayanthi electronics is into the business of producing indoor decoratives. The c
 |Color preference?|Multi Colored|objective|
 |What should be the budget?|Make it within Rs 4000|constraint|
 |Where do you intend to use the item?|Should look professional enough to use in both office and home|objective|
-|How powerful should the lights be?|It must light up one cubicle|function|
+|Do you want an alarm feature?|Yes, it should house an Alarm clock|function|
 
 ### Basic survey and requirements 
 |Observation from surveys|Requirements|
@@ -39,12 +39,12 @@ Design a decorative item, which is portable and easy to carry, produce different
 ###  Identify constraints
 |Sl.no|constraints|
 |--|--|
-|1|It should be less than 500 grams|
-|2|Dimensions by 1 foot*1 foot* 1 foot |
+|1|It should be less than 1000 grams|
+|2|Dimensions within 1 foot*1 foot* 1 foot |
 |3|Cost should be around Rs 4000|
 
 ### Problem definition version 1.2
-Design a decorative item, which is portable and easy to carry. It should produce different 3d patterns and characters in sequence. It should be colorful and user-friendly. The device should not exceed 1feet, should weigh less than 400grams, the budget must not exceed Rs 4000.
+Design a decorative item, which is portable and easy to carry. It should produce different 3d patterns and characters in sequence. It should be colorful and user-friendly. The device should not exceed 1 feet in all 3 Dimensions, should weigh less than 1000grams, the budget must not exceed Rs 4000.
 
 ### 1.5	Establish function
 
@@ -59,8 +59,15 @@ Design a decorative item, which is portable and easy to carry. It should produce
 Design a decorative led cube, which is portable and easy to carry. It should produce different 3d patterns and characters in sequence. It should be colorful and user-friendly. The device should not exceed 1feet, should weigh less than 500grams, the budget must not exceed Rs 4000.
 Additionally, it should be able to play music, has a night lamp mode and also houses an alarm clock.
 
-
- 
+## Cost Estimation
+* Arduino Mega- Rs 850
+* Base for decorative - Rs 600
+* LED's- Rs 400
+* 7 Segment Display + Buzzer - Rs 400
+ ### OR
+  Alarm Clock - Rs 300
+* Bluetooth Speaker - Rs 600
+* Miscellaneous Cost - Rs 500
 
 
 
