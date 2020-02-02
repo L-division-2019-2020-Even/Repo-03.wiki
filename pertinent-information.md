@@ -6,13 +6,13 @@ Jayanthi electronics is into the business of producing indoor decorative. Custom
 ## Actual problem 
 Normal lighting and items are not attractive enough to catch customer attention.
 ## Sources searched
-•	https://www.instructables.com/          
-•	https://www.engineersgarage.com/         
-•	https://forum.arduino.cc/        
-•	https://www.youtube.com/?gl=IN&tab=r1       
-•	https://create.arduino.cc/           
-•	https://tutorial45.com/            
-•	https://create.arduino.cc/projecthub/TheTNR/make-a-huge-led-cylinder-8-x-4-x-16-with-arduino-49a87dref=tag&ref_id=led&offset=4        
+•	https://www.instructables.com/id/Led-Cube-8x8x8/         
+•	https://www.electronicshub.org/8x8x8-led-cube/       
+•	https://create.arduino.cc/projecthub/TheTNR/make-a-huge-led-cylinder-8-x-4-x-16-with-arduino-49a87d       
+•	https://create.arduino.cc/projecthub/projects/tags/led      
+•	https://create.arduino.cc/projecthub/Equinaut/rgb-led-snowflake-with-arduino-uno-8553b6        
+•	https://www.youtube.com/watch?v=kHvcf89McvU        
+•	https://www.youtube.com/watch?v=T5Aq7cRc-mU       
 •	https://create.arduino.cc/projecthub/jiripraus/arduinoflake-139a82?ref=tag&ref_id=led&offset=15           
 •	https://www.instructables.com/id/Led-Cube-8x8x8/         
 
